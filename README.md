@@ -1,7 +1,7 @@
 ### Olá! Eu sou a Evely 👋
 
 Sou **Estagiária em Dados na Neoenergia**, atuando no setor de **Recuperação de Crédito**, com foco em **indicadores, relatórios e análise de grandes bases de dados** relacionadas à inadimplência e comportamento de clientes.
-Atualmente curso **Ciência da Computação (4/8)** e tenho interesse em transformar dados em **insights que apoiem decisões estratégicas de negócio**.
+Atualmente curso **Ciência da Computação (5/8)** e tenho interesse em transformar dados em **insights que apoiem decisões estratégicas de negócio**.
 
 ---
 
